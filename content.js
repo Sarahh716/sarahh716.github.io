@@ -21,9 +21,6 @@ window.SITE = {
   intro: "In The Bell Jar, every fig on the tree is a different life, and picking one means losing the rest. I study computer engineering, and I keep reaching for another fig.",
 
   /* ---------- HOME: the figs on the tree ----------
-     The painting has 16 figs, so keep 16 lines. To feature something new, replace one of them:
-     a 17th line would not show, because there is no painted fig for it to open.
-     The first 15 run from the top of the tree to the bottom. The 16th is the fig by the trunk, lower left.
      title: heading on the card     text: one or two short sentences
      icon:  the drawing inside the fig. Choose from:
             brush cap chip flag food globe hall hang henna key line peak pin quill sat search sprout sun weight yarn
@@ -79,7 +76,6 @@ window.SITE = {
      link and linkText: optional. Use "" for none. */
   projects: [
     { name: "SAMA Sat", picture: "img/pcb.jpg", text: "A 2U CubeSat carrying a camera and a GPS payload, built with a team at the Sharjah Space & Astronomy Hub. My part was the on-board computer, the communications subsystem and the PCB that ties the subsystems together.", link: "https://www.instagram.com/p/DbGbI9hoYGa/", linkText: "Watch my DIY PCB reel" },
-    { name: "Rihla", picture: "dunes", text: "A tourism promotion platform. It won first place and AED 20,000 at the Sharjah Tourism Innovation Hackathon 2026.", link: "", linkText: "" },
     { name: "RedLine AI", picture: "bars", text: "A fraud detection pipeline in Python and PyTorch, end to end from data ingestion to an inference API.", link: "", linkText: "" },
     { name: "PCOS gene expression", picture: "grid", text: "Statistical modelling in Python on high-dimensional biological datasets.", link: "", linkText: "" }
   ],
@@ -97,7 +93,7 @@ window.SITE = {
      Programmes and societies: ["Name", "Detail under the name"]. Use "" for no detail. */
   programmes: [
     ["Young Future Energy Leaders", "Khalifa University, Abu Dhabi, 2026 to 2027"],
-    ["Future17 research", "University of Exeter, remote, 2026"],
+    ["Future17 research", "University of Exeter, remote, 2026. Worked with a team of students from around the world to tackle problems faced by Horta De Terra"],
     ["Future Thought Leaders", "Research on LLMs in requirements engineering, under Dr. Dana Dghyam"],
     ["McKinsey.org Forward", "Remote programme, April to June"]
   ],
